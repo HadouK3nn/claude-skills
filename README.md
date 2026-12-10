@@ -8,13 +8,25 @@ They are shared as I use them, so they mention me, my tools and my own rules. Cl
 
 ## The skills
 
+### Client work
+
 | Skill | What it does |
 |---|---|
 | [Prospect Audit](skills/prospect-audit/SKILL.md) | Audits a local business or coach in about 15 minutes: website and mobile speed, ads and tracking (Meta Pixel, GA4, Tag Manager), and reviews. Picks the one biggest leak, then drafts a one page audit and an outreach email for me to review. |
 | [Triple AAA Proposal](skills/triple-aaa-proposal/SKILL.md) | Turns a sales call into a proposal. Reads the Google Meet notes, picks the right package, writes the proposal doc, saves a Gmail draft and logs it in my Obsidian vault. |
 | [Ad Copy Builder](skills/ad-copy-builder/SKILL.md) | Writes Meta and Google ads in my standard format (hook, funnel stage, framework, copy, offer, CTA, creative direction), checks them against ad policy, and adds a testing plan. |
+
+### Video
+
+| Skill | What it does |
+|---|---|
 | [CapCut Talking Head Edit](skills/capcut-talking-head-edit/SKILL.md) | Cuts a talking head video in CapCut without opening CapCut. Transcribes the raw takes, picks the best take of each line, writes the CapCut project file directly, then adds motion graphics made in Higgsfield. |
-| [Cinema Seat Finder](skills/cinema-seat-finder/SKILL.md) | A personal one. Scans every showtime for a movie across Ayala and SM cinemas in Cebu, reads each seat map, and recommends the best eye level, middle seats. Never buys anything. |
+
+### Personal
+
+| Skill | What it does |
+|---|---|
+| [Cinema Seat Finder](skills/cinema-seat-finder/SKILL.md) | Scans every showtime for a movie across Ayala and SM cinemas in Cebu, reads each seat map, and recommends the best eye level, middle seats. Never buys anything. |
 
 ## What they show
 
